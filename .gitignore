@@ -1,0 +1,23 @@
+# 构建产物
+build/
+dist/
+*.exe
+!启动电视.bat
+
+# 用户数据 / 探测缓存
+data/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 本地日志与临时
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
